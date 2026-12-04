@@ -66,10 +66,10 @@ window.SITE_CONTENT = {
 
     // --- VÍDEOS LONGOS (YouTube / Widescreen) ---
     {
-      title: "Edição com transição",
+      title: "VOX SEAS | Escondi frutas raras e quem encontrar fica com elas!",
       youtubeId: "GPzggt_2CDw",
-      category: "Edição",
-      categoryEn: "Editing",
+      category: "Gameplay",
+      categoryEn: "Gameplay",
       type: "video",
       format: "horizontal",
     },
