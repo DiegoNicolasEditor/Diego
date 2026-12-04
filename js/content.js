@@ -32,14 +32,6 @@ window.SITE_CONTENT = {
   projects: [
     // --- VÍDEOS CURTOS (Shorts / Reels / TikTok) ---
     {
-      title: "Edição com transição",
-      youtubeId: "GPzggt_2CDw",
-      category: "Edição",
-      categoryEn: "Editing",
-      type: "short",
-      format: "vertical",
-    },
-    {
       title: "Zenix Blox Fruits - Publicidade",
       youtubeId: "6xIJSPdCA9A",
       category: "Publicidade",
@@ -73,6 +65,14 @@ window.SITE_CONTENT = {
     },
 
     // --- VÍDEOS LONGOS (YouTube / Widescreen) ---
+    {
+      title: "Edição com transição",
+      youtubeId: "GPzggt_2CDw",
+      category: "Edição",
+      categoryEn: "Editing",
+      type: "video",
+      format: "horizontal",
+    },
     {
       title: "Mundo eterno - Minecraft",
       youtubeId: "QWExYEmhqRM",
